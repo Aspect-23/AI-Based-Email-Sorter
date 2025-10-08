@@ -7,8 +7,8 @@ from googleapiclient.discovery import build
 from litellm import completion
 
 # Hardcoded credentials for testing
-OPENROUTER_API_KEY = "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"
-GMAIL_USER = "suheil.farhan2421@gmail.com"  # Your Gmail address
+OPENROUTER_API_KEY = "" # Your API
+GMAIL_USER = ""  # Your Gmail address
 
 # Gmail API setup
 SCOPES = ['https://www.googleapis.com/auth/gmail.modify']
@@ -19,7 +19,7 @@ if not creds or not creds.valid:
     if creds and creds.expired and creds.refresh_token:
         creds.refresh(Request())
     else:
-        flow = InstalledAppFlow.from_client_secrets_file('client_secret_325630573673-e9rjionuii5ijhkoovebu8tertl57697.apps.googleusercontent.com.json', SCOPES)
+        flow = InstalledAppFlow.from_client_secrets_file('config.json', SCOPES) # Credentials
         creds = flow.run_local_server(port=0)
         with open('token.json', 'w') as token:
             token.write(creds.to_json())
@@ -132,4 +132,5 @@ if __name__ == "__main__":
     
     # Uncomment for real Gmail processing (after testing)
     # print("Processing real Gmail emails...")
+
     # process_real_emails(max_results=5)
