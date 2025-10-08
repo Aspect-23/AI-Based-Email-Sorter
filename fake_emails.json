@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "from": "customer1@example.com",
+    "subject": "Order #1234 Not Delivered!",
+    "body": "Hi, my order #1234 was supposed to arrive last week, but it’s still not here. Please help!"
+  },
+  {
+    "id": "2",
+    "from": "scammer@fake.com",
+    "subject": "Urgent: Verify Your Account",
+    "body": "Your account is locked. Send your credit card details now to unlock it!"
+  },
+  {
+    "id": "3",
+    "from": "support@quickshopdeals.com",
+    "subject": "Complaint About Recent Purchase",
+    "body": "The product I received is defective. I want a refund or replacement ASAP."
+  },
+  {
+    "id": "4",
+    "from": "promo@dealz.com",
+    "subject": "Exclusive Offer Just for You!",
+    "body": "Click here for 90% off on luxury watches. Limited time only!"
+  }
+]
